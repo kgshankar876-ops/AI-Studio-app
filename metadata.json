@@ -1,0 +1,6 @@
+{
+  "name": "Self-Attendance Pro",
+  "description": "वर्कर्स की दैनिक उपस्थिति, वेतन, ओवरटाइम और मासिक रिपोर्ट मैनेज करने वाला Progressive Web App (Firebase और Google Drive sync के साथ)।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
